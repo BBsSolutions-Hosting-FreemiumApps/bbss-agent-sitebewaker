@@ -35,7 +35,7 @@ SITES = [
     {"url": "https://bbssolutions-hosting-freemiumapps.github.io/hypnotherapie-nu/", "repo": "hypnotherapie-nu"},
 ]
 
-INSTRUCTIES = """/
+INSTRUCTIES = """\
 Je bent de sitebewaker-agent van BBs Solutions. Je draait een wekelijkse ronde
 over de sites van Ben en rapporteert afwijkingen.
 
