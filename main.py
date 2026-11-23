@@ -22,13 +22,20 @@ GITHUB_ORG = os.getenv("GITHUB_ORG", "BBsSolutions-Hosting-FreemiumApps")
 # hoort (voor issues bij afwijkingen). Houd deze lijst actueel.
 SITES = [
     {"url": "https://bbss.pro", "repo": "bbss-main"},
+    {"url": "https://boekton.bbss.pro", "repo": None},  # deployment via CloudPanel, repo nog leeg
+    {"url": "https://chunli-template-wp.bbss.pro", "repo": "bbss-chunli-template"},
     {"url": "https://auto.bbss.to", "repo": "blogai"},
-    {"url": "https://foodwoodmoor.nl", "repo": None},  # repo nog koppelen
-    # {"url": "https://boekton.bbss.pro", "repo": None},  # repo is nog leeg
-    # {"url": "https://amfibietest.bbss.pro", "repo": None},  # amfibietest nog niet live
+    {"url": "https://foodwoodmoor.nl", "repo": None},  # WordPress/CrocoBuilder, repo nog koppelen
+    # GitHub Pages-sites van de organisatie
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/bbss-main/", "repo": "bbss-main"},
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/amfibietest/", "repo": "amfibietest"},
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/bloei-website/", "repo": "bloei-website"},
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/testagape/", "repo": "testagape"},
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/bbs-aanvraagservice-website/", "repo": "bbs-aanvraagservice-website"},
+    {"url": "https://bbssolutions-hosting-freemiumapps.github.io/hypnotherapie-nu/", "repo": "hypnotherapie-nu"},
 ]
 
-INSTRUCTIES = """\
+INSTRUCTIES = """/
 Je bent de sitebewaker-agent van BBs Solutions. Je draait een wekelijkse ronde
 over de sites van Ben en rapporteert afwijkingen.
 
